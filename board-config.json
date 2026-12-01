@@ -1,0 +1,23 @@
+{
+  "name": "EZ Start Kit+ + NodeMCU-32S",
+  "controller": "ESP32-D0WD-V3",
+  "firmware": "MicroPython",
+  "pin_numbering": "GPIO；擴充板 IO 編號不是 GPIO 編號",
+  "devices": {
+    "buzzer": {"name": "無源蜂鳴器", "board_io": "IO0", "gpio": 14},
+    "light_sensor": {"name": "光感測器", "board_io": "IO1", "gpio": 39, "type": "ADC"},
+    "potentiometer": {"name": "可變電阻", "board_io": "IO2", "gpio": 34, "type": "ADC"},
+    "infrared_receiver": {"name": "紅外線接收器", "board_io": "IO3", "gpio": 33},
+    "led_red": {"name": "紅色 LED", "board_io": "IO4", "gpio": 16},
+    "led_yellow": {"name": "黃色 LED", "board_io": "IO5", "gpio": 12},
+    "led_green": {"name": "綠色 LED", "board_io": "IO6", "gpio": 13},
+    "temperature_humidity": {"name": "DHT11 溫濕度感測器", "board_io": "IO7", "gpio": 15},
+    "button_a": {"name": "按鍵 A", "board_io": "IO11", "gpio": 5, "pressed_level": 0},
+    "relay": {"name": "繼電器", "board_io": "IO13", "gpio": 25, "active_level": null},
+    "button_b": {"name": "按鍵 B", "board_io": "IO15", "gpio": 36, "pressed_level": 0},
+    "rgb_led": {"name": "RGB LED 燈條", "board_io": "IO16", "gpio": 26, "type": "WS2812B", "count": 3},
+    "oled": {"name": "OLED 顯示器", "interface": "I2C", "scl_board_io": "IO17", "scl_gpio": 22, "sda_board_io": "IO18", "sda_gpio": 21, "width": 128, "height": 64, "controller": null, "i2c_address": null}
+  },
+  "notes": ["部分板載元件需由擴充板供電。", "GPIO34、GPIO36、GPIO39 為僅輸入腳位，GPIO36 不支援內建上拉。", "OLED 控制器與 I2C 位址及繼電器觸發電位尚未實機確認。"],
+  "references": ["https://sites.google.com/site/wenyunotify/23-mpy-blockly/01-nodemcu-32s", "https://edu.icshop.com.tw/products/esp32/ez-start-kit-plus/"]
+}
